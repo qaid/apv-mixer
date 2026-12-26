@@ -31,7 +31,7 @@ A small native macOS mixer app that looks like a DJ mixer. It does two jobs:
 |------|-----------|
 | AS1 | "All other audio sources" means both other input devices (mics, interfaces) and apps playing audio (Spotify, browser, Music). |
 | AS2 | The Mac runs macOS 27. The app targets macOS 27 only ([Charting scope decisions](https://github.com/qaid/apv-mixer/issues/2)). |
-| AS3 | Personal use only. No App Store, no distribution to others. |
+| AS3 | Built for one owner and one Mac. No App Store. The source code has the MIT license. |
 | AS4 | Level control, mute, metering and the Sound settings controls are enough for v1. The DJ mixer is a visual style, not a request for DJ features. |
 
 ---

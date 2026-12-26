@@ -4,7 +4,7 @@ A Mac app that looks like a DJ mixer. Each sound source gets its own strip: the 
 
 Main use: turn on the turntable, open the app, turn up the turntable's Level knob, hear the record.
 
-The app needs macOS 27. It is for personal use on one Mac.
+The app needs macOS 27. I built it for my own Mac.
 
 ## Set up once
 
@@ -63,3 +63,7 @@ If Loopback also sends the turntable to your speakers, the record plays twice or
 - **A strip shows "No signal"**: the mixer gets only silence from that input. Check that the turntable is on, the needle is on the record, and the USB cable is in. If the strip shows "Disconnected", the Mac cannot see the device: plug the USB cable in again.
 - **The turntable meter does not move and there is no "No signal" label**: its Level knob is at the bottom, so the mixer has not opened the turntable yet. Turn the knob up.
 - **App strips are silent**: check System Audio Recording (see "Give permissions").
+
+## License
+
+MIT. See `LICENSE`.
