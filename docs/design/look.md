@@ -1,6 +1,6 @@
 # Look
 
-The target is a rotary DJ mixer: `reference.png` shows the same mixer in silver and in black. Match its materials and controls, not its layout or functions. Spec §6 sets the strip contents; the P2 styling deviation in `implementation-notes.md` records why this look replaces §6's styling.
+The target is a rotary DJ mixer, in silver and in black. Match the materials and controls that these rules describe, not the layout or functions of a real mixer. Spec §6 sets the strip contents; the P2 styling deviation in `implementation-notes.md` records why this look replaces §6's styling.
 
 Exact colours and sizes live in the code (`Faceplate.swift`, `Knob.swift`, `VUMeter.swift`, `StripView.swift`). These rules say what the code must look like.
 
@@ -54,4 +54,4 @@ Exact colours and sizes live in the code (`Faceplate.swift`, `Knob.swift`, `VUMe
 
 ## How to check
 
-Run `scripts/snapshot.sh`, then look at the PNG files next to `reference.png`. The `ui-reviewer` agent does this after any UI change.
+Run `scripts/snapshot.sh`, then compare the PNG files with these rules. The `ui-reviewer` agent does this after any UI change.

@@ -9,7 +9,7 @@ You review how the mixer **looks**. You see it only through snapshots; the owner
 
 ## Inputs
 
-1. Read `docs/design/look.md` and look at `docs/design/reference.png`.
+1. Read `docs/design/look.md`.
 2. Run `scripts/snapshot.sh` (it builds the views offscreen, with sample data, and prints the PNG paths). Look at every PNG it prints, in Light and in Dark. If the script fails, report its error and stop.
 3. Read the diff you were given (or `git diff` against the base named in your brief) to know which views changed.
 
@@ -17,7 +17,7 @@ Done when you have looked at every PNG in both appearances.
 
 ## What to check
 
-- **Look rules**: each rule in `look.md`, one by one, against the snapshots. Compare materials and controls with `reference.png`.
+- **Look rules**: each rule in `look.md`, one by one, against the snapshots.
 - **Alignment and spacing**: measure, do not estimate. Use Python with PIL (`python3 -I`) to find edges and centres in the PNGs (they are drawn at scale 2). Check that knobs, meters and buttons line up across strips, that input and app strips keep their meters level, and that spacing repeats.
 - **Contrast**: compute the contrast ratio of each label colour against the plate behind it, from sampled pixels. Flag text under 4.5:1 and controls under 3:1.
 - **Clipping**: text cut off or squeezed, controls touching the window edge or each other, long strip names.

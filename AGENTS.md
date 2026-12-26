@@ -29,7 +29,7 @@ Put a new check's code inside `@main struct Check<Name> { static func main() { â
 
 ## Look
 
-The look target is `docs/design/look.md`, with `docs/design/reference.png`. After a change to view code, run `scripts/snapshot.sh` and look at its PNG files; before the owner's look check, run the `ui-reviewer` agent.
+The look target is `docs/design/look.md`. After a change to view code, run `scripts/snapshot.sh` and look at its PNG files; before the owner's look check, run the `ui-reviewer` agent.
 
 ## Hardware gate
 
